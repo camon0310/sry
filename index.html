@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Dearest Bachu, Baby Girl ❤️ | I Am So Sorry</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Canvas Confetti CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Floating Background Canvas -->
+    <canvas id="heartCanvas"></canvas>
+
+    <!-- Top Music Controls & Audio Visualizer -->
+    <div class="audio-control-bar">
+        <button id="musicToggleBtn" class="glass-btn">
+            <i data-lucide="music"></i> <span id="musicBtnText">Play Song 🎵</span>
+        </button>
+    </div>
+
+    <!-- Hidden YouTube Audio Player -->
+    <div id="ytPlayerWrap" style="position:fixed; bottom:-999px; left:-999px; width:1px; height:1px; opacity:0; pointer-events:none;">
+        <iframe id="ytAudioFrame" width="300" height="200" 
+            src="https://www.youtube.com/embed/ockBQHusA7o?enablejsapi=1&autoplay=0&loop=1&playlist=ockBQHusA7o" 
+            allow="autoplay">
+        </iframe>
+    </div>
+
+
+    <main class="container">
+
+        <!-- HERO SECTION -->
+        <section class="hero-section glass-card">
+            <div class="hero-badge">
+                <i data-lucide="heart" class="heart-pulse"></i> A Special Message For My Bachu, Baby Girl 💖
+            </div>
+            
+            <h1 class="hero-title">
+                To My Dearest <span class="highlight-name">My Bachu, Baby Girl</span>,<br>
+                I Am Truly, Deeply Sorry ❤️
+            </h1>
+            
+            <p class="hero-subtitle">
+                Making you angry was the last thing I ever wanted to do. You mean everything to me, and my world feels empty without your smile. Please forgive me...
+            </p>
+
+            <div class="hero-cta">
+                <a href="#photoSection" class="btn btn-primary">
+                    <i data-lucide="sparkles"></i> Open My Heart
+                </a>
+                <a href="#sorry1000Section" class="btn btn-secondary">
+                    <i data-lucide="heart-handshake"></i> See 1,000 Apologies
+                </a>
+            </div>
+        </section>
+
+        <!-- PHOTO SPOTLIGHT & BEAR SECTION -->
+        <section id="photoSection" class="spotlight-section">
+            <div class="spotlight-grid">
+                
+                <!-- Caleen's Photo Card -->
+                <div class="photo-card glass-card">
+                    <div class="photo-frame">
+                        <img src="assets/caleen_portrait.jpg" alt="My Bachu, Baby Girl" class="caleen-img">
+                        <div class="photo-overlay">
+                            <span class="photo-tag"><i data-lucide="crown"></i> My Princess</span>
+                        </div>
+                    </div>
+                    <div class="photo-details">
+                        <h3>My Bachu, Baby Girl 💖</h3>
+                        <p class="quote">"The prettiest girl with the sweetest heart. You bring sunshine into my life every single day."</p>
+                    </div>
+                </div>
+
+                <!-- Cute Apology Bear Card -->
+                <div class="bear-card glass-card">
+                    <div class="bear-img-wrap">
+                        <img src="assets/cute_apology_bear.jpg" alt="Apology Bear" class="bear-img">
+                    </div>
+                    <div class="bear-details">
+                        <h3>I'm Holding My Ears... 🥺</h3>
+                        <p>Look how sorry I am! I promise to make it up to you with unlimited love, hugs, and endless care.</p>
+                        <div class="bear-badges">
+                            <span class="badge">100% Sincere</span>
+                            <span class="badge">Zero Excuses</span>
+                            <span class="badge">Forever Yours</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- PHOTO GALLERY / SNAPCHAT MEMORIES -->
+        <section class="gallery-section glass-card">
+            <div class="section-header">
+                <h2><i data-lucide="camera"></i> Precious Memories of My Bachu, Baby Girl 📸</h2>
+                <p>Every photo reminds me of how truly blessed I am to have you in my life</p>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="assets/real_photo_1.jpg" alt="My Bachu Pout Face">
+                    <div class="gallery-caption">✨ Cute Pout Face 😚</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/real_photo_2.jpg" alt="My Bachu Cafe Date">
+                    <div class="gallery-caption">💖 Pure Elegance 👑</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/real_photo_3.jpg" alt="My Bachu Radiant Smile">
+                    <div class="gallery-caption">🌸 Prettiest Smile 😊</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/rot_90_ccw.jpg" alt="My Bachu Princess">
+                    <div class="gallery-caption">👑 My Gorgeous Queen 💕</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- OUR COUPLE MEMORIES SECTION -->
+        <section class="couple-memories-section glass-card">
+            <div class="section-header">
+                <h2><i data-lucide="heart"></i> Our Special Memories Together 💑</h2>
+                <p>Reminding us of all the beautiful, silly, and sweet moments we share</p>
+            </div>
+
+            <div class="couple-grid">
+                <div class="couple-card">
+                    <div class="couple-img-wrap">
+                        <img src="assets/couple_memory_1.jpg" alt="Our Cute Moment 1">
+                    </div>
+                    <div class="couple-info">
+                        <h3>Our Silly & Cute Moments 🤪</h3>
+                        <p>"Making silly faces, laughing uncontrollably, and just being our crazy selves together."</p>
+                    </div>
+                </div>
+
+                <div class="couple-card">
+                    <div class="couple-img-wrap">
+                        <img src="assets/couple_memory_2.jpg" alt="Our Cozy Moment 2">
+                    </div>
+                    <div class="couple-info">
+                        <h3>Cozy & Pure Love 💖</h3>
+                        <p>"Holding you close, feeling your warmth, and knowing I'm the luckiest person alive."</p>
+                    </div>
+                </div>
+
+                <div class="couple-card">
+                    <div class="couple-img-wrap">
+                        <img src="assets/couple_memory_3.jpg" alt="Our Sweet Moment 3">
+                    </div>
+                    <div class="couple-info">
+                        <h3>My Favorite Place Is With You ✨</h3>
+                        <p>"Looking into your sweet eyes and knowing that you are my home forever."</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- ROMANTIC SHAYARI SECTION -->
+        <section class="shayari-section glass-card">
+            <div class="section-header">
+                <h2><i data-lucide="scroll"></i> Dil Se Shayari... Just For You 📜</h2>
+                <p>Expressing what words alone cannot say</p>
+            </div>
+
+            <div class="shayari-grid">
+                
+                <div class="shayari-card">
+                    <div class="shayari-icon">🌸</div>
+                    <p class="hindi-text">
+                        "Galti ho gayi mujhse, mujhe maaf kar do na,<br>
+                        Apne is pyare se dil me thodi si jagah de do na.<br>
+                        Teri narazgi se ye dil udaas rehta hai,<br>
+                        Tum muskura do ek baar, bass itni si iltaja kar do na..."
+                    </p>
+                    <p class="translation">
+                        (I made a mistake, please forgive me my love. Your sadness breaks my heart, just smile for me once again...)
+                    </p>
+                </div>
+
+                <div class="shayari-card">
+                    <div class="shayari-icon">✨</div>
+                    <p class="hindi-text">
+                        "Na tumse door raha jata hai, na tere bin jiya jata hai,<br>
+                        Meri har ek saans me tera hi naam aata hai.<br>
+                        Maaf kar do mujhe meri jaan, mere bachu, baby girl,<br>
+                        Ab aur tumse naraz hoke nahi tarsa jata hai..."
+                    </p>
+                    <p class="translation">
+                        (I cannot stay away from you, nor live without you. Every breath I take whispers your name. Please forgive me, my bachu, baby girl...)
+                    </p>
+                </div>
+
+                <div class="shayari-card">
+                    <div class="shayari-icon">💖</div>
+                    <p class="english-poem">
+                        "In a sky full of glowing stars, you are my only light,<br>
+                        I hate that I caused a single shadow tonight.<br>
+                        I promise to cherish you, hold you, and care,<br>
+                        With a love that is pure, eternal, and rare."
+                    </p>
+                    <p class="translation">
+                        (My solemn promise to always put your happiness first!)
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- MY PROMISES & LOVE COUPONS -->
+        <section class="promises-section">
+            <div class="section-header">
+                <h2><i data-lucide="award"></i> My Solemn Promises To My Bachu, Baby Girl 🤝</h2>
+                <p>Cross my heart and hope to die, I will never break these!</p>
+            </div>
+
+            <div class="promises-grid">
+                
+                <div class="promise-card glass-card">
+                    <div class="promise-icon"><i data-lucide="shield-check"></i></div>
+                    <h3>1. Never Again</h3>
+                    <p>I will never repeat what upset you today. I've learned my lesson and will always be mindful of your feelings.</p>
+                </div>
+
+                <div class="promise-card glass-card">
+                    <div class="promise-icon"><i data-lucide="ear"></i></div>
+                    <h3>2. Listen First</h3>
+                    <p>I promise to listen to you with open arms, complete patience, and pure understanding whenever something bothers you.</p>
+                </div>
+
+                <div class="promise-card glass-card">
+                    <div class="promise-icon"><i data-lucide="heart-handshake"></i></div>
+                    <h3>3. Prioritize Your Happiness</h3>
+                    <p>Your smile is my top priority. If making you happy means giving up everything else, I'll do it in a heartbeat!</p>
+                </div>
+
+                <div class="promise-card glass-card">
+                    <div class="promise-icon"><i data-lucide="gift"></i></div>
+                    <h3>4. Daily Pampering</h3>
+                    <p>More dates, unexpected hugs, favorite treats, and endless love to remind you how special you are to me.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- INTERACTIVE GAME: WILL YOU FORGIVE ME? -->
+        <section class="forgive-game-section glass-card">
+            <div class="game-box">
+                <div class="game-emoji" id="gameEmoji">🥺</div>
+                <h2>My Bachu, Baby Girl, Will You Please Forgive Me?</h2>
+                <p>Click your answer below! (Hint: There's only one right answer 😉)</p>
+
+                <div class="game-buttons">
+                    <button id="yesBtn" class="btn btn-yes">
+                        <i data-lucide="heart"></i> YES, I Forgive You! ❤️
+                    </button>
+                    <button id="noBtn" class="btn btn-no">
+                        NO 😤
+                    </button>
+                </div>
+                
+                <div id="funnyResponse" class="funny-text"></div>
+            </div>
+        </section>
+
+        <!-- THE 1000 SORRIES WALL -->
+        <section id="sorry1000Section" class="sorry-wall-section glass-card">
+            <div class="section-header">
+                <h2><i data-lucide="heart-pulse"></i> 1,000 Apologies Written From My Heart ❤️</h2>
+                <p>1,000 individual promises of love and apology for you, my bachu, baby girl! ❤️</p>
+
+
+                <div class="wall-controls">
+                    <button id="scrollToTopBtn" class="glass-btn"><i data-lucide="arrow-up"></i> Jump to #1</button>
+                    <button id="scrollToBottomBtn" class="glass-btn"><i data-lucide="arrow-down"></i> Jump to #1000</button>
+                    <input type="text" id="sorrySearch" placeholder="Search sorries... (e.g. #500)" class="sorry-search-input">
+                </div>
+            </div>
+
+            <!-- Scrollable 1000 Sorries Grid -->
+            <div class="sorry-grid-container" id="sorryGrid">
+                <!-- Javascript will dynamically inject 1000 unique sorries here! -->
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="footer glass-card">
+            <p>Made with infinite love, regret & dedication for <span class="highlight-name">My Bachu, Baby Girl</span> ❤️</p>
+            <p class="small-text">"You are my today, my tomorrow, and my forever."</p>
+        </footer>
+
+    </main>
+
+    <!-- SUCCESS MODAL (Triggers when YES is clicked) -->
+    <div id="successModal" class="modal-backdrop hidden">
+        <div class="modal-card glass-card">
+            <div class="modal-icon">🎉💖✨</div>
+            <h2>THANK YOU MY BACHU, BABY GIRL!</h2>
+            <p>You just made me the happiest person in the universe! I promise to hold you tight and never let you down ever again.</p>
+            <div class="modal-love-quote">
+                "I love you more than words, 1000 sorries, or any website could ever show!"
+            </div>
+            <button id="closeModalBtn" class="btn btn-primary">
+                Send A Big Hug 🤗
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
